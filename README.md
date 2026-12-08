@@ -27,8 +27,22 @@ I'm a B.Tech student passionate about technology, programming, Artificial Intell
 
 ### 🤝 Connect With Me
 
-- LinkedIn:
+- LinkedIn:www.linkedin.com/in/dashrath-gujar-94ab7a2b7
 
 ---
 
 ⭐ *Learning Every Day. Building for Tomorrow.*
+
+
+### 💻 Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
+</p>
+
+### 📚 Currently Learning
+- Python Programming
+- Data Structures & Algorithms
+- Mathematics for Machine Learning
+- Artificial Intelligence & Machine Learning
+
