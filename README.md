@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hey, I'm Dashrath Gujar 👋
 
-<!--
-**dashrathgujar316-glitch/dashrathgujar316-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring AI/ML Engineer | Python Developer
 
-Here are some ideas to get you started:
+I'm a B.Tech student passionate about technology, programming, Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech in Artificial Intelligence & Machine Learning
+- 🐍 Currently learning Python
+- 🧠 Practicing Data Structures & Algorithms
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 🎯 Building projects and improving my coding skills
+
+### 🛠️ Technologies I'm Learning
+
+- Python
+- Git & GitHub
+- Data Structures & Algorithms
+- NumPy & Pandas
+- Machine Learning
+
+### 📈 My Goals
+
+- Become an AI/ML Engineer
+- Build real-world projects
+- Improve problem-solving skills
+- Contribute to open-source projects
+
+### 🤝 Connect With Me
+
+- LinkedIn:
+
+---
+
+⭐ *Learning Every Day. Building for Tomorrow.*
